@@ -21,5 +21,12 @@ All logic is divided into clean layers such as:
 - **Exceptions** – Custom exceptions for wrong inputs  
 - **Main (BusMainClass.java)** – Console UI for interacting with the system  
 
+🛠 Technologies Used
+
+- **Java 8**
+- OOP Concepts  
+- Collections (ArrayList)
+- Custom Exceptions
+- Packages
 
 
